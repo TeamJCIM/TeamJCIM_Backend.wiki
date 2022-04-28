@@ -1,7 +1,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   | safety/IotStatusDetail| Iot Status 제공(IotNum, 온도 추가)    |
+| GET   | scheduler/IotDangerStatus/:IotNum| Iot Status 제공    |
 
 ### 요청 헤더
 
@@ -11,40 +11,59 @@ Content-Type: application/json
 
 ### 요청 바디
 
-```json
-{
-    "IotNum": 1227564000
-}
-```
+없음
 
 ### 응답 바디
 
 
-#### IotNum이 존재하지 않음
-
-```json
-{
-    "status": 200,
-    "success": false,
-    "message": "해당하는 IoTNum의 안전 데이터가 존재하지 않습니다."
-}
-```
-
-#### IotNum이 존재함. IoT Status 제공(IotNum, 온도 추가)
+#### 안전일 때
 
 ```json
 {
     "status": 200,
     "success": true,
-    "message": "안전 데이터 존재",
-    "data": {
-        "IotNum": 1227564000,
-        "Temperature": 37.21,
-        "AlarmVoltage": 0,
-        "AlarmElectric": 0,
-        "AlarmLeakage": 0,
-        "AlarmArc": 0,
-        "AlarmTemperature": 0
-    }
+    "message": "해당하는 IoTNum의 Status는 안전합니다."
+}
+```
+
+#### 주의일 때
+
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "해당하는 IoTNum의 Status는 주의입니다.",
+    "data": [
+        {
+            "DataId": 131,
+            "IotNum": 17171717,
+            "Date": "2021-09-04T15:00:00.000Z",
+            "AlarmVoltage": 1,
+            "AlarmElectric": 0,
+            "AlarmLeakage": 0,
+            "AlarmArc": 0,
+            "AlarmTemperature": 0
+        }
+    ]
+}
+```
+### 위험일 때
+```json
+{
+    "status": 200,
+    "success": true,
+    "message": "해당하는 IoTNum의 Status는 위험입니다.",
+    "data": [
+        {
+            "DataId": 52,
+            "IotNum": 12345678,
+            "Date": "2021-09-04T15:15:00.000Z",
+            "AlarmVoltage": 1,
+            "AlarmElectric": 0,
+            "AlarmLeakage": 0,
+            "AlarmArc": 0,
+            "AlarmTemperature": 0
+        },
+    ]
 }
 ```
