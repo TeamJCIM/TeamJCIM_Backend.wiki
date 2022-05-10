@@ -1,6 +1,6 @@
 # Team_JCIM API Sheet
 
-**BASE URL : 3.36.50.0:3000/**
+**BASE URL : 3.39.193.230:3000/**
 
 **[예시]
 - BASE URL + API 
