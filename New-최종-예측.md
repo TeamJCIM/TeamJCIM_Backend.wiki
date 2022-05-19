@@ -1,7 +1,7 @@
 
 | 메소드 | 경로   | 짧은 설명 |
 | ------ | ------ | --------- |
-| GET   | predict/predictNextMonth/:IotNum| 2월 28일치의 예측값 출력    |
+| GET   | predict/predictNextMonth_tmp/:IotNum| 30일치와 총합 예측값 출력   |
 
 ### 요청 헤더
 
