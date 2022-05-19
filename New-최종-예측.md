@@ -16,36 +16,201 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "예측 전력량",
-    "data": [
-        "72597.22521972656",
-        "79025.84240722656",
-        "66686.26318359375",
-        "77592.58203125",
-        "65144.46032714844",
-        "55051.5703125",
-        "73359.16638183594",
-        "82153.02368164062",
-        "81381.04296875",
-        "77331.04602050781",
-        "74304.45788574219",
-        "67957.32641601562",
-        "43719.5107421875",
-        "82201.33288574219",
-        "78306.68200683594",
-        "81885.48425292969",
-        "78407.41284179688",
-        "84014.56762695312",
-        "72569.74645996094",
-        "51115.42858886719",
-        "66794.31945800781",
-        "70303.78637695312",
-        "72981.169921875",
-        "78130.72265625",
-        "70596.65832519531",
-        "74062.61535644531",
-        "38958.031982421875",
-        "66113.09362792969"
+    "message": [
+        "30일 예측 데이터, 달의 합 예측 데이터",
+        [
+            {
+                "PredictData": 21.535
+            },
+            {
+                "PredictData": 22.555
+            },
+            {
+                "PredictData": 23.273
+            },
+            {
+                "PredictData": 24.24
+            },
+            {
+                "PredictData": 26.165
+            },
+            {
+                "PredictData": 21.52
+            },
+            {
+                "PredictData": 17.139
+            },
+            {
+                "PredictData": 18.075
+            },
+            {
+                "PredictData": 22.703
+            },
+            {
+                "PredictData": 20.665
+            },
+            {
+                "PredictData": 23.227
+            },
+            {
+                "PredictData": 22.593
+            },
+            {
+                "PredictData": 20.604
+            },
+            {
+                "PredictData": 17.093
+            },
+            {
+                "PredictData": 19.518
+            },
+            {
+                "PredictData": 20.793
+            },
+            {
+                "PredictData": 21.187
+            },
+            {
+                "PredictData": 20.199
+            },
+            {
+                "PredictData": 19.24
+            },
+            {
+                "PredictData": 17.021
+            },
+            {
+                "PredictData": 14.264
+            },
+            {
+                "PredictData": 22.718
+            },
+            {
+                "PredictData": 23.708
+            },
+            {
+                "PredictData": 22.204
+            },
+            {
+                "PredictData": 22.622
+            },
+            {
+                "PredictData": 21.863
+            },
+            {
+                "PredictData": 19.492
+            },
+            {
+                "PredictData": 17.782
+            },
+            {
+                "PredictData": 18.552
+            },
+            {
+                "PredictData": 19.318
+            },
+            {
+                "PredictData": 18.941
+            },
+            {
+                "PredictData": 19.227
+            },
+            {
+                "PredictData": 12.859
+            },
+            {
+                "PredictData": 25.636
+            },
+            {
+                "PredictData": 20.393
+            },
+            {
+                "PredictData": 19.691
+            },
+            {
+                "PredictData": 12.534
+            },
+            {
+                "PredictData": 15.251
+            },
+            {
+                "PredictData": 22.457
+            },
+            {
+                "PredictData": 16.469
+            },
+            {
+                "PredictData": 18.009
+            },
+            {
+                "PredictData": 24.101
+            },
+            {
+                "PredictData": 20.744
+            },
+            {
+                "PredictData": 16.24
+            },
+            {
+                "PredictData": 15.587
+            },
+            {
+                "PredictData": 22.569
+            },
+            {
+                "PredictData": 21.233
+            },
+            {
+                "PredictData": 22.602
+            },
+            {
+                "PredictData": 20.881
+            },
+            {
+                "PredictData": 19.33
+            },
+            {
+                "PredictData": 12.066
+            },
+            {
+                "PredictData": 17.689
+            },
+            {
+                "PredictData": 22.887
+            },
+            {
+                "PredictData": 18.187
+            },
+            {
+                "PredictData": 20.934
+            },
+            {
+                "PredictData": 21.308
+            },
+            {
+                "PredictData": 21.95
+            },
+            {
+                "PredictData": 15.304
+            },
+            {
+                "PredictData": 19.005
+            },
+            {
+                "PredictData": 22.979
+            },
+            {
+                "PredictData": 19.581
+            },
+            {
+                "PredictData": 21.844
+            }
+        ],
+        [
+            {
+                "PredictData": 640.809
+            }
+        ]
     ]
 }
 ```
