@@ -11,59 +11,52 @@ Content-Type: application/json
 
 ### 특이사항
 
-Date 값이 7시간 뺀 값으로 나옵니다. +7시간해서 처리부탁합니다.
+Date 값이 7시간 뺀 값으로 나옵니다. +7시간해서 처리부탁합니다. ^*^
 
 ### 응답 바디
 
 
-#### 안전일 때
+#### 오늘날짜의 주의와 위험데이터를 보여줍니다 (예시는 위험데이터 없음)
 
 ```json
 {
     "status": 200,
     "success": true,
-    "message": "해당하는 IoTNum의 Status는 안전합니다."
-}
-```
-
-#### 주의일 때
-
-```json
-{
-    "status": 200,
-    "success": true,
-    "message": "해당하는 IoTNum의 Status는 주의입니다.",
+    "message": "오늘 들어온 주의,위험데이터",
     "data": [
-        {
-            "DataId": 131,
-            "IotNum": 17171717,
-            "Date": "2021-09-04T15:00:00.000Z",
-            "AlarmVoltage": 1,
-            "AlarmElectric": 0,
-            "AlarmLeakage": 0,
-            "AlarmArc": 0,
-            "AlarmTemperature": 0
-        }
-    ]
-}
-```
-### 위험일 때
-```json
-{
-    "status": 200,
-    "success": true,
-    "message": "해당하는 IoTNum의 Status는 위험입니다.",
-    "data": [
-        {
-            "DataId": 52,
-            "IotNum": 12345678,
-            "Date": "2021-09-04T15:15:00.000Z",
-            "AlarmVoltage": 1,
-            "AlarmElectric": 0,
-            "AlarmLeakage": 0,
-            "AlarmArc": 0,
-            "AlarmTemperature": 0
-        },
+        [
+            {
+                "DataId": 1,
+                "IotNum": 1232713263,
+                "Date": "2022-05-19T17:27:01.000Z",
+                "AlarmVoltage": 0,
+                "AlarmElectric": 0,
+                "AlarmLeakage": 1,
+                "AlarmArc": 0,
+                "AlarmTemperature": 0
+            },
+            {
+                "DataId": 2,
+                "IotNum": 1232713263,
+                "Date": "2022-05-19T17:27:02.000Z",
+                "AlarmVoltage": 0,
+                "AlarmElectric": 0,
+                "AlarmLeakage": 1,
+                "AlarmArc": 0,
+                "AlarmTemperature": 0
+            },
+            {
+                "DataId": 3,
+                "IotNum": 1232713263,
+                "Date": "2022-05-19T17:27:03.000Z",
+                "AlarmVoltage": 0,
+                "AlarmElectric": 0,
+                "AlarmLeakage": 1,
+                "AlarmArc": 0,
+                "AlarmTemperature": 0
+            }
+        ],
+        []
     ]
 }
 ```
